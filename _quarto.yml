@@ -29,8 +29,6 @@ website:
         href: about.qmd
       - text: Blog
         href: blog.qmd
-      - text: Works
-        href: works.qmd
     right:
       - icon: github
         href: https://github.com/xuzhihaoup

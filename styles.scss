@@ -64,6 +64,73 @@ main.content {
   max-width: 1040px;
 }
 
+#quarto-content:has(.about-works-layout) #title-block-header {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  #quarto-content.page-layout-article:has(.about-works-layout) {
+    grid-template-columns:
+      [screen-start] minmax(1.5rem, 1fr)
+      [screen-start-inset page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, 1400px)
+      [body-content-end body-end body-end-outset page-end-inset page-end screen-end-inset] minmax(1.5rem, 1fr)
+      [screen-end];
+  }
+
+  #quarto-content.page-layout-article:has(.about-works-layout) main.content {
+    max-width: none;
+    width: 100%;
+  }
+}
+
+.about-works-layout {
+  align-items: start;
+  display: grid;
+  gap: clamp(2rem, 4vw, 4.5rem);
+  grid-template-columns: minmax(260px, 0.72fr) minmax(0, 1.75fr);
+  padding: clamp(2.5rem, 6vw, 5.5rem) 0;
+}
+
+.about-panel {
+  position: sticky;
+  top: 6rem;
+}
+
+.about-panel h2,
+.works-panel h2 {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  letter-spacing: -0.04em;
+  margin-top: 0;
+}
+
+.about-panel h3,
+.works-panel h3 {
+  margin-top: 2rem;
+}
+
+.works-panel {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(2rem, 4vw, 4.5rem);
+}
+
+@media (max-width: 991px) {
+  .about-works-layout {
+    grid-template-columns: 1fr;
+    padding-top: 2.5rem;
+  }
+
+  .about-panel {
+    position: static;
+  }
+
+  .works-panel {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-left: 0;
+    padding-top: 2.5rem;
+  }
+}
+
 /* Use the desktop canvas for long-form posts: wide article on the left,
    independent table of contents on the right. */
 @media (min-width: 1200px) {
@@ -192,18 +259,21 @@ main.content {
   border-bottom: 1px solid var(--line);
 }
 
-.publication-item h3 {
+.publication-item h3,
+.publication-item h4 {
   font-size: clamp(1.08rem, 2vw, 1.28rem);
   line-height: 1.45;
   margin: 0 0 0.65rem;
 }
 
-.publication-item h3 a {
+.publication-item h3 a,
+.publication-item h4 a {
   color: var(--ink);
   text-decoration: none;
 }
 
-.publication-item h3 a:hover {
+.publication-item h3 a:hover,
+.publication-item h4 a:hover {
   color: var(--accent);
 }
 
@@ -294,6 +364,7 @@ main.content .quarto-figure figcaption {
   .hero-actions .btn {
     text-align: center;
   }
+
 }
 
 @media (prefers-reduced-motion: reduce) {

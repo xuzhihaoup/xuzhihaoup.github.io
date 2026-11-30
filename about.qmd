@@ -1,11 +1,15 @@
 ---
 title: "About"
-description: "关于 Zhihao Xu。"
+description: "关于 Zhihao Xu，以及公开研究成果。"
 output-file: index.html
 toc: false
 ---
 
-## Research interests
+::: {.about-works-layout}
+::: {.about-panel}
+## About
+
+### Research interests
 
 一起做有意思、有挑战、有价值的工作
 
@@ -18,12 +22,62 @@ toc: false
 - 支撑实验效率的 AI systems
 - Quantum for AI
 
-## Contact
+### Contact
 
 - GitHub: [@xuzhihaoup](https://github.com/xuzhihaoup)
 - Bilibili: [space.bilibili.com/442360831](https://space.bilibili.com/442360831)
 - Email: [24zhxu@stu.edu.cn](mailto:24zhxu@stu.edu.cn)
 
-## 关于本站
+### 关于本站
 
 此站用于记录个人研究
+:::
+
+::: {.works-panel}
+## Works
+
+### Publications {#publications}
+
+\*: equal contribution
+
+::: {.publication-item}
+#### [Less is More: Identifying Causally Necessary Regions for Segmentation via Evolutionary Search](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7Gv7a-EAAAAJ&citation_for_view=7Gv7a-EAAAAJ:qjMakFHDy7sC)
+
+**Zhihao Xu**, Yibiao Rong
+
+::: {.publication-venue}
+*Neural Networks*, Article 109969, 2026
+:::
+:::
+
+::: {.publication-item}
+#### [LEF-JEPA: Denoising-Trained Latent Energy Fields for Spatial Representation Learning](https://arxiv.org/abs/2611.08989)
+
+Zhiyuan Liu\*, **Zhihao Xu\***, Sicheng Liu, Huanhuan Huang
+
+::: {.publication-venue}
+arXiv:2611.08989, 2026
+:::
+:::
+
+::: {.publication-item}
+#### [Phase-VLA: Efficient Long-Horizon Manipulation via Proprioception-Guided Visual Attention](https://rasevents.org/uploads/documents/pdfviewer/9e/29/235190-1589.pdf)
+
+Yancong Wei\*, **Zhihao Xu\***, Sicheng Liu, Kangkang Dong, Houde Liu
+
+::: {.publication-venue}
+IEEE/RSJ International Conference on Intelligent Robots and Systems (**IROS 2026**)
+:::
+:::
+
+::: {.publication-item}
+#### [Using genetic algorithm to search for the optimal skip connections in convolutional neural networks with encoder-decoder architectures](https://doi.org/10.1016/j.bspc.2026.110013)
+
+Yibiao Rong\*, **Zhihao Xu\***
+
+::: {.publication-venue}
+*Biomedical Signal Processing and Control*, Volume 120, Part A, Article 110013, 2026
+:::
+:::
+:::
+:::

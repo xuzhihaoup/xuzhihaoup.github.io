@@ -50,7 +50,7 @@ git push origin main
 
 ## 更新作品
 
-直接编辑 `works.qmd`。在作品数量较少时，手工维护比引入额外数据管线更清晰；论文多起来后再迁移到 BibTeX。
+直接编辑 `about.qmd` 中的 `.works-panel`。About 与 Works 共用主页：左栏是个人简介，右栏是论文列表。作品数量较少时，手工维护比引入额外数据管线更清晰；论文多起来后再迁移到 BibTeX。
 
 ## GitHub Pages 部署
 
