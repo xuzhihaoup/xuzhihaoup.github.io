@@ -41,7 +41,7 @@ toc: false
 \*: equal contribution
 
 ::: {.publication-item}
-#### [Less is More: Identifying Causally Necessary Regions for Segmentation via Evolutionary Search](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7Gv7a-EAAAAJ&citation_for_view=7Gv7a-EAAAAJ:qjMakFHDy7sC)
+#### [Less is More: Identifying Causally Necessary Regions for Segmentation via Evolutionary Search](https://www.sciencedirect.com/science/article/pii/S0893608026014218)
 
 **Zhihao Xu**, Yibiao Rong
 
