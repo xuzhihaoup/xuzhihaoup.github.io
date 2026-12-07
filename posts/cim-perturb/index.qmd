@@ -3,6 +3,7 @@ title: "用扰动把CIM的低能搜索变成多峰分布采样：一次从模式
 date: 2026-11-16
 description: "从原始CIM Sampling概率失真出发，逐步验证一阶Gumbel扰动、二阶因子扰动及其组合，讨论Perturb-and-MAP恢复Boltzmann分布的效果与边界。"
 author: "Zhihao Xu"
+draft: true
 categories:
   - CIM
   - Ising
