@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="661" viewBox="0 0 980 661">
+<rect width="100%" height="100%" fill="white"/>
+<text x="490.0" y="29" text-anchor="middle" font-size="19" font-family="sans-serif">Experiment 24: perturb-and-MAP versus all-candidate mixture</text>
+<g font-family="sans-serif" fill="#222">
+<line x1="78" y1="390.0" x2="955" y2="390.0" stroke="#ddd"/>
+<text x="70" y="394.0" text-anchor="end" font-size="11">0</text>
+<line x1="78" y1="323.0" x2="955" y2="323.0" stroke="#ddd"/>
+<text x="70" y="327.0" text-anchor="end" font-size="11">0.0702</text>
+<line x1="78" y1="256.0" x2="955" y2="256.0" stroke="#ddd"/>
+<text x="70" y="260.0" text-anchor="end" font-size="11">0.14</text>
+<line x1="78" y1="189.0" x2="955" y2="189.0" stroke="#ddd"/>
+<text x="70" y="193.0" text-anchor="end" font-size="11">0.211</text>
+<line x1="78" y1="122.0" x2="955" y2="122.0" stroke="#ddd"/>
+<text x="70" y="126.0" text-anchor="end" font-size="11">0.281</text>
+<line x1="78" y1="55.0" x2="955" y2="55.0" stroke="#ddd"/>
+<text x="70" y="59.0" text-anchor="end" font-size="11">0.351</text>
+<line x1="78" y1="55" x2="78" y2="390" stroke="#333"/>
+<line x1="78" y1="390" x2="955" y2="390" stroke="#333"/>
+<text transform="translate(20 222.5) rotate(-90)" text-anchor="middle" font-size="13">probability / empirical frequency</text>
+<text x="98.9" y="414" text-anchor="middle" font-size="11">S01</text>
+<rect x="81.76" y="356.75" width="34.24" height="33.25" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="85.93" y="312.51" width="25.89" height="77.49" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="90.11" y="233.85" width="17.54" height="156.15" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="140.6" y="414" text-anchor="middle" font-size="11">S02</text>
+<rect x="123.52" y="341.75" width="34.24" height="48.25" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="127.70" y="332.36" width="25.89" height="57.64" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="131.87" y="349.14" width="17.54" height="40.86" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="182.4" y="414" text-anchor="middle" font-size="11">S03</text>
+<rect x="165.28" y="323.30" width="34.24" height="66.70" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="169.46" y="318.62" width="25.89" height="71.38" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="173.63" y="345.22" width="17.54" height="44.78" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="224.2" y="414" text-anchor="middle" font-size="11">S04</text>
+<rect x="207.04" y="313.27" width="34.24" height="76.73" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="211.22" y="323.77" width="25.89" height="66.23" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="215.40" y="354.84" width="17.54" height="35.16" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="265.9" y="414" text-anchor="middle" font-size="11">S05</text>
+<rect x="248.81" y="383.65" width="34.24" height="6.35" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="252.98" y="381.60" width="25.89" height="8.40" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="257.16" y="381.91" width="17.54" height="8.09" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="307.7" y="414" text-anchor="middle" font-size="11">S06</text>
+<rect x="290.57" y="358.20" width="34.24" height="31.80" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="294.74" y="358.89" width="25.89" height="31.11" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="298.92" y="372.48" width="17.54" height="17.52" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="349.5" y="414" text-anchor="middle" font-size="11">S07</text>
+<rect x="332.33" y="365.32" width="34.24" height="24.68" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="336.51" y="368.24" width="25.89" height="21.76" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="340.68" y="376.56" width="17.54" height="13.44" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="391.2" y="414" text-anchor="middle" font-size="11">S08</text>
+<rect x="374.09" y="292.05" width="34.24" height="97.95" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="378.27" y="299.15" width="25.89" height="90.85" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="382.44" y="316.06" width="17.54" height="73.94" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="433.0" y="414" text-anchor="middle" font-size="11">S09</text>
+<rect x="415.85" y="388.43" width="34.24" height="1.57" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="420.03" y="389.81" width="25.89" height="0.19" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="424.21" y="389.56" width="17.54" height="0.44" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="474.7" y="414" text-anchor="middle" font-size="11">S10</text>
+<rect x="457.62" y="388.43" width="34.24" height="1.57" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="461.79" y="389.81" width="25.89" height="0.19" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="465.97" y="389.60" width="17.54" height="0.40" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="516.5" y="414" text-anchor="middle" font-size="11">S11</text>
+<rect x="499.38" y="361.74" width="34.24" height="28.26" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="503.55" y="348.58" width="25.89" height="41.42" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="507.73" y="361.83" width="17.54" height="28.17" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="558.3" y="414" text-anchor="middle" font-size="11">S12</text>
+<rect x="541.14" y="371.45" width="34.24" height="18.55" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="545.32" y="370.53" width="25.89" height="19.47" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="549.49" y="377.94" width="17.54" height="12.06" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="600.0" y="414" text-anchor="middle" font-size="11">S13</text>
+<rect x="582.90" y="365.95" width="34.24" height="24.05" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="587.08" y="365.38" width="25.89" height="24.62" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="591.25" y="375.88" width="17.54" height="14.12" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="641.8" y="414" text-anchor="middle" font-size="11">S14</text>
+<rect x="624.66" y="377.49" width="34.24" height="12.51" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="628.84" y="373.39" width="25.89" height="16.61" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="633.02" y="375.80" width="17.54" height="14.20" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="683.5" y="414" text-anchor="middle" font-size="11">S15</text>
+<rect x="666.43" y="333.49" width="34.24" height="56.51" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="670.60" y="337.13" width="25.89" height="52.87" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="674.78" y="360.89" width="17.54" height="29.11" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="725.3" y="414" text-anchor="middle" font-size="11">S16</text>
+<rect x="708.19" y="261.99" width="34.24" height="128.01" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="712.36" y="283.31" width="25.89" height="106.69" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="716.54" y="313.27" width="17.54" height="76.73" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="767.1" y="414" text-anchor="middle" font-size="11">S17</text>
+<rect x="749.95" y="388.20" width="34.24" height="1.80" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="754.13" y="389.81" width="25.89" height="0.19" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="758.30" y="389.43" width="17.54" height="0.57" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="808.8" y="414" text-anchor="middle" font-size="11">S18</text>
+<rect x="791.71" y="388.20" width="34.24" height="1.80" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="795.89" y="389.81" width="25.89" height="0.19" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="800.06" y="389.43" width="17.54" height="0.57" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="850.6" y="414" text-anchor="middle" font-size="11">S19</text>
+<rect x="833.47" y="296.84" width="34.24" height="93.16" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="837.65" y="296.48" width="25.89" height="93.52" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="841.83" y="318.31" width="17.54" height="71.69" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="892.4" y="414" text-anchor="middle" font-size="11">S20</text>
+<rect x="875.23" y="222.75" width="34.24" height="167.25" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="879.41" y="225.86" width="25.89" height="164.14" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="883.59" y="85.45" width="17.54" height="304.55" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<text x="934.1" y="414" text-anchor="middle" font-size="11">other</text>
+<rect x="917.00" y="356.43" width="34.24" height="33.57" fill="#264653" fill-opacity="0.30" stroke="#264653" stroke-width="1.0"/>
+<rect x="921.17" y="380.65" width="25.89" height="9.35" fill="#457b9d" fill-opacity="0.60" stroke="#457b9d" stroke-width="1.0"/>
+<rect x="925.35" y="378.22" width="17.54" height="11.78" fill="#e76f51" fill-opacity="0.88" stroke="#e76f51" stroke-width="1.0"/>
+<rect x="78" y="448" width="13" height="13" fill="#264653" fill-opacity="0.7"/>
+<text x="96" y="459" font-size="12">exact Boltzmann</text>
+<rect x="233" y="448" width="13" height="13" fill="#457b9d" fill-opacity="0.7"/>
+<text x="251" y="459" font-size="12">one local MAP per perturbation</text>
+<rect x="508" y="448" width="13" height="13" fill="#e76f51" fill-opacity="0.7"/>
+<text x="526" y="459" font-size="12">all returned candidates</text>
+<text x="78" y="477" font-size="12">state key:</text>
+<text x="78.0" y="491.0" font-size="12">S01 = 00000000</text>
+<text x="297.2" y="491.0" font-size="12">S02 = 00000011</text>
+<text x="516.5" y="491.0" font-size="12">S03 = 00001100</text>
+<text x="735.8" y="491.0" font-size="12">S04 = 00001111</text>
+<text x="78.0" y="512.0" font-size="12">S05 = 00110000</text>
+<text x="297.2" y="512.0" font-size="12">S06 = 00110011</text>
+<text x="516.5" y="512.0" font-size="12">S07 = 00111100</text>
+<text x="735.8" y="512.0" font-size="12">S08 = 00111111</text>
+<text x="78.0" y="533.0" font-size="12">S09 = 01111111</text>
+<text x="297.2" y="533.0" font-size="12">S10 = 10111111</text>
+<text x="516.5" y="533.0" font-size="12">S11 = 11000000</text>
+<text x="735.8" y="533.0" font-size="12">S12 = 11000011</text>
+<text x="78.0" y="554.0" font-size="12">S13 = 11001100</text>
+<text x="297.2" y="554.0" font-size="12">S14 = 11001111</text>
+<text x="516.5" y="554.0" font-size="12">S15 = 11110000</text>
+<text x="735.8" y="554.0" font-size="12">S16 = 11110011</text>
+<text x="78.0" y="575.0" font-size="12">S17 = 11110111</text>
+<text x="297.2" y="575.0" font-size="12">S18 = 11111011</text>
+<text x="516.5" y="575.0" font-size="12">S19 = 11111100</text>
+<text x="735.8" y="575.0" font-size="12">S20 = 11111111</text>
+<text x="78.0" y="596.0" font-size="12">other = all remaining states</text>
+</g></svg>
